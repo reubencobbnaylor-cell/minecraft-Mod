@@ -1,0 +1,29 @@
+{
+  "temperature": 0.4,
+  "downfall": 0.5,
+  "has_precipitation": true,
+  "effects": {
+    "sky_color": 1715005,
+    "fog_color": 726560,
+    "water_color": 662058,
+    "water_fog_color": 1288,
+    "grass_color": 4020782,
+    "foliage_color": 3099174,
+    "mood_sound": { "sound": "minecraft:ambient.cave", "tick_delay": 6000, "block_search_extent": 8, "offset": 2.0 },
+    "additions_sound": { "sound": "minecraft:ambient.underwater.loop.additions.ultra_rare", "tick_chance": 0.005 }
+  },
+  "carvers": { "air": [] },
+  "features": [],
+  "spawners": {
+    "monster": [
+      { "type": "abyssal_dread:sea_snake", "weight": 30, "minCount": 1, "maxCount": 2 },
+      { "type": "abyssal_dread:abyssal_angler", "weight": 20, "minCount": 1, "maxCount": 1 },
+      { "type": "abyssal_dread:gulper_eel", "weight": 8, "minCount": 1, "maxCount": 1 }
+    ],
+    "water_ambient": [
+      { "type": "abyssal_dread:ghost_fish", "weight": 25, "minCount": 3, "maxCount": 6 }
+    ],
+    "creature": []
+  },
+  "spawn_costs": {}
+}

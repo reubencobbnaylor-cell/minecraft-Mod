@@ -1,0 +1,17 @@
+{
+  "itemGroup.abyssal_dread": "Abyssal Dread",
+  "generator.abyssal_dread.abyss": "Abyssal Dread",
+  "entity.abyssal_dread.leviathan": "The Leviathan",
+  "entity.abyssal_dread.sea_snake": "Abyssal Sea Snake",
+  "entity.abyssal_dread.abyssal_angler": "Abyssal Angler",
+  "entity.abyssal_dread.gulper_eel": "Gulper Eel",
+  "entity.abyssal_dread.ghost_fish": "Ghost Fish",
+  "item.abyssal_dread.leviathan_spawn_egg": "Leviathan Spawn Egg",
+  "item.abyssal_dread.sea_snake_spawn_egg": "Sea Snake Spawn Egg",
+  "item.abyssal_dread.abyssal_angler_spawn_egg": "Abyssal Angler Spawn Egg",
+  "item.abyssal_dread.gulper_eel_spawn_egg": "Gulper Eel Spawn Egg",
+  "item.abyssal_dread.ghost_fish_spawn_egg": "Ghost Fish Spawn Egg",
+  "block.abyssal_dread.abyss_frond": "Abyss Frond",
+  "block.abyssal_dread.bloodweed": "Bloodweed",
+  "block.abyssal_dread.tube_anemone": "Tube Anemone"
+}
